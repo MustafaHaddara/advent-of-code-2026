@@ -1,4 +1,4 @@
-test_input = """57
+test_input = """
 """
 
 def solve_a(input_data: str):

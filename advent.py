@@ -1,10 +1,11 @@
 from argparse import ArgumentParser
 
-from days import Day01
+from days import Day01, Day02
 
 handlers = [
     None,
     Day01,
+    Day02,
 ]
 
 def main():
